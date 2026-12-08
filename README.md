@@ -14,12 +14,12 @@ x install flux2
 
 ## Code insight
 
-Total: **46,508** lines of code across **618** files in the top 5 languages.
+Total: **46,670** lines of code across **620** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 38,073 | 7,124 | 6,335 | 363 |
-| Yaml | 7,258 | 23 | 96 | 233 |
+| Go | 38,217 | 7,143 | 6,360 | 364 |
+| Yaml | 7,276 | 23 | 96 | 234 |
 | Sh | 576 | 67 | 78 | 3 |
 | Hcl | 320 | 0 | 61 | 14 |
 | Json | 147 | 0 | 0 | 5 |
@@ -37,27 +37,27 @@ Overall score: **9.3 / 10**
 ## Release
 
 - **Latest**: `v2.10.1` (2026-11-20)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-07
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 8,579 · **Forks**: 837 · **Open issues**: 1,690 · **Contributors**: 223
+- **Stars**: 8,595 · **Forks**: 841 · **Open issues**: 1,691 · **Contributors**: 224
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 1863 · **Open PRs**: 53 · **Closed issues**: 1483 · **Open issues**: 207 · **Commits**: 4166
+- **Releases**: 218 · **Merged PRs**: 1873 · **Open PRs**: 49 · **Closed issues**: 1487 · **Open issues**: 204 · **Commits**: 4176
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 25 | 11 | 7 | 12 | 0 |
-| last60d | 2026-10-07 | 2 | 66 | 15 | 14 | 17 | 0 |
-| 90d | 2026-09-07 | 3 | 80 | 16 | 19 | 20 | 0 |
-| last180d | 2026-06-09 | 9 | 133 | 23 | 42 | 34 | 0 |
-| 360d | 2025-12-11 | 18 | 220 | 31 | 103 | 48 | 0 |
-| last720d | 2024-12-16 | 31 | 395 | 35 | 222 | 87 | 744 |
+| 30d | 2026-11-08 | 1 | 34 | 7 | 11 | 9 | 22 |
+| last60d | 2026-10-09 | 2 | 75 | 11 | 17 | 14 | 81 |
+| 90d | 2026-09-09 | 3 | 90 | 12 | 22 | 17 | 100 |
+| last180d | 2026-06-11 | 9 | 143 | 19 | 46 | 31 | 158 |
+| 360d | 2025-12-13 | 18 | 230 | 27 | 107 | 45 | 252 |
+| last720d | 2024-12-18 | 31 | 405 | 31 | 225 | 84 | 753 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for flux2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:09:35Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:11:55Z._
