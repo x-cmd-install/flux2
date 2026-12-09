@@ -14,11 +14,11 @@ x install flux2
 
 ## Code insight
 
-Total: **46,670** lines of code across **620** files in the top 5 languages.
+Total: **46,977** lines of code across **623** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 38,217 | 7,143 | 6,360 | 364 |
+| Go | 38,524 | 7,201 | 6,405 | 367 |
 | Yaml | 7,276 | 23 | 96 | 234 |
 | Sh | 576 | 67 | 78 | 3 |
 | Hcl | 320 | 0 | 61 | 14 |
@@ -37,27 +37,27 @@ Overall score: **9.3 / 10**
 ## Release
 
 - **Latest**: `v2.10.1` (2026-11-20)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 8,595 · **Forks**: 841 · **Open issues**: 1,691 · **Contributors**: 224
+- **Stars**: 8,782 · **Forks**: 868 · **Open issues**: 1,693 · **Contributors**: 224
 
 ## Totals (cumulative)
 
-- **Releases**: 218 · **Merged PRs**: 1873 · **Open PRs**: 49 · **Closed issues**: 1487 · **Open issues**: 204 · **Commits**: 4176
+- **Releases**: 218 · **Merged PRs**: 1880 · **Open PRs**: 47 · **Closed issues**: 1490 · **Open issues**: 203 · **Commits**: 4185
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 34 | 7 | 11 | 9 | 22 |
-| last60d | 2026-10-09 | 2 | 75 | 11 | 17 | 14 | 81 |
-| 90d | 2026-09-09 | 3 | 90 | 12 | 22 | 17 | 100 |
-| last180d | 2026-06-11 | 9 | 143 | 19 | 46 | 31 | 158 |
-| 360d | 2025-12-13 | 18 | 230 | 27 | 107 | 45 | 252 |
-| last720d | 2024-12-18 | 31 | 405 | 31 | 225 | 84 | 753 |
+| 30d | 2026-11-09 | 1 | 39 | 7 | 14 | 7 | 26 |
+| last60d | 2026-10-10 | 2 | 82 | 9 | 20 | 13 | 86 |
+| 90d | 2026-09-10 | 3 | 97 | 10 | 25 | 16 | 105 |
+| last180d | 2026-06-12 | 9 | 148 | 17 | 49 | 30 | 163 |
+| 360d | 2025-12-14 | 18 | 237 | 25 | 110 | 44 | 257 |
+| last720d | 2024-12-19 | 31 | 412 | 29 | 228 | 83 | 762 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for flux2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:11:55Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:37:23Z._
