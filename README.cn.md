@@ -14,19 +14,19 @@ x install flux2
 
 ## 代码洞察
 
-合计: **46,977** 行代码（覆盖前 5 种语言、共 **623** 个文件）。
+合计: **47,365** 行代码（覆盖前 5 种语言、共 **625** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 38,524 | 7,201 | 6,405 | 367 |
-| Yaml | 7,276 | 23 | 96 | 234 |
-| Sh | 576 | 67 | 78 | 3 |
+| Go | 38,869 | 7,228 | 6,431 | 368 |
+| Yaml | 7,317 | 23 | 96 | 235 |
+| Sh | 578 | 69 | 78 | 3 |
 | Hcl | 320 | 0 | 61 | 14 |
 | Json | 147 | 0 | 0 | 5 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **9.3 / 10**
+总评分: **9.4 / 10**
 
 ## 源代码
 
@@ -36,49 +36,49 @@ x install flux2
 
 ## 发布
 
-- **最新版本**: `v2.10.1` (2026-11-20)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v2.10.2` (2026-12-10)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 8,782 · **Fork**: 868 · **开放 issue**: 1,693 · **贡献者**: 224
+- **Star**: 8,782 · **Fork**: 866 · **开放 issue**: 1,695 · **贡献者**: 225
 
 ## 累计统计
 
-- **发布数**: 218 · **已合并 PR**: 1880 · **开放 PR**: 47 · **已关闭 issue**: 1490 · **开放 issue**: 203 · **提交数**: 4185
+- **发布数**: 219 · **已合并 PR**: 1892 · **开放 PR**: 42 · **已关闭 issue**: 1492 · **开放 issue**: 203 · **提交数**: 4198
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 39 | 7 | 14 | 7 | 26 |
-| last60d | 2026-10-10 | 2 | 82 | 9 | 20 | 13 | 86 |
-| 90d | 2026-09-10 | 3 | 97 | 10 | 25 | 16 | 105 |
-| last180d | 2026-06-12 | 9 | 148 | 17 | 49 | 30 | 163 |
-| 360d | 2025-12-14 | 18 | 237 | 25 | 110 | 44 | 257 |
-| last720d | 2024-12-19 | 31 | 412 | 29 | 228 | 83 | 762 |
+| 30d | 2026-11-10 | 2 | 50 | 5 | 15 | 8 | 33 |
+| last60d | 2026-10-11 | 3 | 94 | 6 | 21 | 14 | 94 |
+| 90d | 2026-09-11 | 4 | 109 | 7 | 26 | 16 | 113 |
+| last180d | 2026-06-13 | 10 | 160 | 12 | 51 | 30 | 171 |
+| 360d | 2025-12-15 | 19 | 249 | 20 | 112 | 44 | 265 |
+| last720d | 2024-12-20 | 32 | 424 | 24 | 230 | 83 | 775 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [crd-schemas.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/crd-schemas.tar.gz) | 92.3 KiB | `native/unknown` |
-| [flux_2.10.1_checksums.txt](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt) | 1.2 KiB | `other` |
-| [flux_2.10.1_checksums.txt.sigstore.json](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt.sigstore.json) | 9.9 KiB | `other` |
-| [flux_2.10.1_darwin_amd64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_amd64.tar.gz) | 25.6 MiB | `native/darwin/x64` |
-| [flux_2.10.1_darwin_arm64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_arm64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
-| [flux_2.10.1_linux_amd64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz) | 25.0 MiB | `native/linux/x64` |
-| [flux_2.10.1_linux_arm.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm.tar.gz) | 23.5 MiB | `native/linux/arm` |
-| [flux_2.10.1_linux_arm64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
-| [flux_2.10.1_sbom.spdx.json](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_sbom.spdx.json) | 1.1 MiB | `other` |
-| [flux_2.10.1_source_code.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_source_code.tar.gz) | 1.4 MiB | `native/unknown` |
-| [flux_2.10.1_windows_386.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_386.zip) | 24.5 MiB | `native/win/x64` |
-| [flux_2.10.1_windows_amd64.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip) | 25.6 MiB | `native/win/x64` |
-| [flux_2.10.1_windows_arm64.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip) | 22.5 MiB | `native/win/arm64` |
-| [install.yaml](https://github.com/fluxcd/flux2/releases/download/v2.10.1/install.yaml) | 374.9 KiB | `other` |
-| [manifests.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.1/manifests.tar.gz) | 53.5 KiB | `native/unknown` |
-| [provenance.intoto.jsonl](https://github.com/fluxcd/flux2/releases/download/v2.10.1/provenance.intoto.jsonl) | 24.8 KiB | `other` |
+| [crd-schemas.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/crd-schemas.tar.gz) | 94.3 KiB | `native/unknown` |
+| [flux_2.10.2_checksums.txt](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt) | 1.2 KiB | `other` |
+| [flux_2.10.2_checksums.txt.sigstore.json](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt.sigstore.json) | 9.8 KiB | `other` |
+| [flux_2.10.2_darwin_amd64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz) | 25.6 MiB | `native/darwin/x64` |
+| [flux_2.10.2_darwin_arm64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
+| [flux_2.10.2_linux_amd64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz) | 25.0 MiB | `native/linux/x64` |
+| [flux_2.10.2_linux_arm.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm.tar.gz) | 23.5 MiB | `native/linux/arm` |
+| [flux_2.10.2_linux_arm64.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz) | 22.3 MiB | `native/linux/arm64` |
+| [flux_2.10.2_sbom.spdx.json](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_sbom.spdx.json) | 1.1 MiB | `other` |
+| [flux_2.10.2_source_code.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_source_code.tar.gz) | 1.4 MiB | `native/unknown` |
+| [flux_2.10.2_windows_386.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_386.zip) | 24.5 MiB | `native/win/x64` |
+| [flux_2.10.2_windows_amd64.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_amd64.zip) | 25.6 MiB | `native/win/x64` |
+| [flux_2.10.2_windows_arm64.zip](https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_arm64.zip) | 22.5 MiB | `native/win/arm64` |
+| [install.yaml](https://github.com/fluxcd/flux2/releases/download/v2.10.2/install.yaml) | 374.9 KiB | `other` |
+| [manifests.tar.gz](https://github.com/fluxcd/flux2/releases/download/v2.10.2/manifests.tar.gz) | 53.5 KiB | `native/unknown` |
+| [provenance.intoto.jsonl](https://github.com/fluxcd/flux2/releases/download/v2.10.2/provenance.intoto.jsonl) | 24.5 KiB | `other` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ flux2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:37:24Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:44:41Z._
