@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 96523,
       "digest": "sha256:7bebdc9ede9e64ab06b36e87ea3b9cae7f4f7841680e8c5853db9845b127dccb",
-      "download_count": 625,
+      "download_count": 10075,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/crd-schemas.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1208,
       "digest": "sha256:d5e23efba718b1e91a7ad80543c9683ac1955208cf86f91e0e829be7d7df0298",
-      "download_count": 1501,
+      "download_count": 21105,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:11Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10067,
       "digest": "sha256:f3b2ef82b11cad9d336953446f7e7c2607cb7ea3f7784302f41fe313f9ca8a30",
-      "download_count": 2,
+      "download_count": 41,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt.sigstore.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 26834740,
       "digest": "sha256:f3b20a5e38f493e392ecf470614ec14a5b75612e00eaafe5cadf6fe8310e8926",
-      "download_count": 5,
+      "download_count": 106,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 24597876,
       "digest": "sha256:2528aa7412f54b4db95526ced887439d4900487b65ffecd772d08d6cf9016ca1",
-      "download_count": 142,
+      "download_count": 2121,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 26183421,
       "digest": "sha256:bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544",
-      "download_count": 1589,
+      "download_count": 25434,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24594352,
       "digest": "sha256:95fd8d589fa02b81605b522107945b1973dcfd06bad4bf0d1d26e11099950461",
-      "download_count": 6,
+      "download_count": 89,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 23337432,
       "digest": "sha256:08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6",
-      "download_count": 106,
+      "download_count": 1140,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1132697,
       "digest": "sha256:652292316ab0e35a611a87656274acf67e538bf64af1fe0efa3eec7fb01f03e6",
-      "download_count": 1,
+      "download_count": 23,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_sbom.spdx.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1514268,
       "digest": "sha256:a7c07e5a937c16b71c0ab7e86763e6cc898f62151d94c089092f4ee559bace8b",
-      "download_count": 1,
+      "download_count": 10,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_source_code.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 25681623,
       "digest": "sha256:778b70a1617b3fd21de9b3e9d46076d638483e68c1be5b8ebb45d0463f003e90",
-      "download_count": 4,
+      "download_count": 21,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_386.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 26880143,
       "digest": "sha256:8e2fdf1fa83045fc0fda14ea0cbb22f335c56ef42713c147b45ee8e76817775f",
-      "download_count": 16,
+      "download_count": 344,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 23560238,
       "digest": "sha256:0b4332443a3c8b8d27742b4a89ff07214c0f4566beafd6ffb4f0638ceafb84a3",
-      "download_count": 10,
+      "download_count": 65,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_arm64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 383901,
       "digest": "sha256:428a968ef6b2bcb3c2b9b99ec03add8cf2384374c2df3fedb2e8c32e3c8fc374",
-      "download_count": 64,
+      "download_count": 2465,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/install.yaml"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 54821,
       "digest": "sha256:97dea5b349c6e67f5789203b2044cf01ee1116ef45aeeb9bfca49d7b01f74f46",
-      "download_count": 86,
+      "download_count": 746,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:11Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/manifests.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 25135,
       "digest": "sha256:81364776b7944de53ac80d4f8a8f773d5abe034e525a9cb73dc8ecfa0dedc080",
-      "download_count": 6,
+      "download_count": 96,
       "created_at": "2026-12-10T13:37:03Z",
       "updated_at": "2026-12-10T13:37:04Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/provenance.intoto.jsonl"
@@ -616,5 +616,17 @@
   "tarball_url": "https://api.github.com/repos/fluxcd/flux2/tarball/v2.10.2",
   "zipball_url": "https://api.github.com/repos/fluxcd/flux2/zipball/v2.10.2",
   "body": "## Highlights\n\nFlux v2.10.2 is a patch release that hardens artifact fetching and fixes several controller regressions. source-controller now verifies the digest of every layer of an OCI artifact after extracting it, so a truncated or corrupted layer fails the fetch instead of publishing an artifact whose contents do not match its digest, and it reads every certificate in a notation PEM bundle stored in a Secret. Helm index and chart downloads now enforce the configured size limits while reading, including repackaged charts and HTTP chart dependencies. helm-controller fixes the `Ready` condition after uninstall remediation so it follows the newest release, and no longer panics when `status.helmChart` is not a valid object reference. kustomize-controller applies `storage.k8s.io/CSIDriver` objects in the first apply stage, letting a Kustomization install a CSI driver and the workloads that mount its volumes in the same revision. notification-controller fixes commit status deduplication for GitHub, Gitea and Azure DevOps, and source-watcher fixes garbage collection and pruning deleting artifacts and namespaces that are still in use. Helm is updated to v4.3.3, which fixes GHSA-57p9-mwjh-ccg7, GHSA-h9jf-x595-f46h and GHSA-93vf-7wpc-3qjq.\n\nℹ️ Please follow the [Upgrade Procedure for Flux v2.7+](https://github.com/fluxcd/flux2/discussions/5572) for a smooth upgrade from Flux v2.6 to the latest version.\n\nFixes:\n- Fix the `Ready` condition to follow the newest Helm release after uninstall remediation (helm-controller)\n- Clear an unparsable Helm chart status instead of panicking (helm-controller)\n- Apply `storage.k8s.io/CSIDriver` objects in the first apply stage (kustomize-controller, flux CLI)\n- Find the latest GitHub commit status per context (notification-controller)\n- Find the latest Gitea and Azure DevOps commit status per context (notification-controller)\n- Fix Sentry reporting a nil event for trace severity (notification-controller)\n- Verify OCI layer digests after extraction (source-controller)\n- Read all certificates in a notation PEM bundle (source-controller)\n- Limit Helm index and chart download sizes (source-controller)\n- Fix deletion of in-use artifacts and namespaces (source-watcher)\n\n## Components changelog\n\n- helm-controller [v1.7.3](https://github.com/fluxcd/helm-controller/blob/v1.7.3/CHANGELOG.md)\n- kustomize-controller [v1.10.3](https://github.com/fluxcd/kustomize-controller/blob/v1.10.3/CHANGELOG.md)\n- notification-controller [v1.10.2](https://github.com/fluxcd/notification-controller/blob/v1.10.2/CHANGELOG.md)\n- source-controller [v1.10.3](https://github.com/fluxcd/source-controller/blob/v1.10.3/CHANGELOG.md)\n- source-watcher [v2.3.2](https://github.com/fluxcd/source-watcher/blob/v2.3.2/CHANGELOG.md)\n\n## CLI changelog\n\n* Update toolkit components by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6259\n* [release/v2.10.x] Prevent cyclic Kustomization tree traversal by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6257\n* [release/v2.10.x] Contain nested Kustomization path in build and diff by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6256\n* [release/v2.10.x] Fix panic when diffing a SOPS Secret against a live Secret without data by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6255\n* [release/v2.10.x] Fix flaky receiver log check in SPIFFE e2e test by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6251\n* [release/v2.10.x] Reject bootstrap CA files without certificates by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6249\n* [release/v2.10.x] Install plugin binaries atomically without following symlinks by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6248\n* [release/v2.10.x] Fix clean-directory warning format in bootstrap by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6247\n* [release/v2.10.x] Validate tenant namespace and account names by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6241\n* [release/v2.10.x] Allow '=' in push artifact annotation values by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6238\n* [release/v2.10.x] Fix flux logs dropping long log lines by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6237\n* [release/v2.10.x] Allow dots in --health-check object names by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6236\n* [release/v2.10.x] Fix version parsing for digest-only images by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6235\n* [release/v2.10.x] Check status when fetching latest version by @fluxcdbot in https://github.com/fluxcd/flux2/pull/6234\n\n**Full Changelog**: https://github.com/fluxcd/flux2/compare/v2.10.1...v2.10.2\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/fluxcd/flux2/releases/476722548/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 1,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
