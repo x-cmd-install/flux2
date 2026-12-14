@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 96523,
       "digest": "sha256:7bebdc9ede9e64ab06b36e87ea3b9cae7f4f7841680e8c5853db9845b127dccb",
-      "download_count": 16851,
+      "download_count": 24114,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/crd-schemas.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1208,
       "digest": "sha256:d5e23efba718b1e91a7ad80543c9683ac1955208cf86f91e0e829be7d7df0298",
-      "download_count": 39323,
+      "download_count": 57227,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:11Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10067,
       "digest": "sha256:f3b2ef82b11cad9d336953446f7e7c2607cb7ea3f7784302f41fe313f9ca8a30",
-      "download_count": 505,
+      "download_count": 2256,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_checksums.txt.sigstore.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 26834740,
       "digest": "sha256:f3b20a5e38f493e392ecf470614ec14a5b75612e00eaafe5cadf6fe8310e8926",
-      "download_count": 258,
+      "download_count": 474,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 24597876,
       "digest": "sha256:2528aa7412f54b4db95526ced887439d4900487b65ffecd772d08d6cf9016ca1",
-      "download_count": 3389,
+      "download_count": 4663,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 26183421,
       "digest": "sha256:bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544",
-      "download_count": 50604,
+      "download_count": 77856,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24594352,
       "digest": "sha256:95fd8d589fa02b81605b522107945b1973dcfd06bad4bf0d1d26e11099950461",
-      "download_count": 105,
+      "download_count": 115,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 23337432,
       "digest": "sha256:08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6",
-      "download_count": 2364,
+      "download_count": 3916,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1132697,
       "digest": "sha256:652292316ab0e35a611a87656274acf67e538bf64af1fe0efa3eec7fb01f03e6",
-      "download_count": 34,
+      "download_count": 47,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_sbom.spdx.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1514268,
       "digest": "sha256:a7c07e5a937c16b71c0ab7e86763e6cc898f62151d94c089092f4ee559bace8b",
-      "download_count": 22,
+      "download_count": 30,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_source_code.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 25681623,
       "digest": "sha256:778b70a1617b3fd21de9b3e9d46076d638483e68c1be5b8ebb45d0463f003e90",
-      "download_count": 69,
+      "download_count": 83,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_386.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 26880143,
       "digest": "sha256:8e2fdf1fa83045fc0fda14ea0cbb22f335c56ef42713c147b45ee8e76817775f",
-      "download_count": 793,
+      "download_count": 1159,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 23560238,
       "digest": "sha256:0b4332443a3c8b8d27742b4a89ff07214c0f4566beafd6ffb4f0638ceafb84a3",
-      "download_count": 92,
+      "download_count": 104,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:13Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_arm64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 383901,
       "digest": "sha256:428a968ef6b2bcb3c2b9b99ec03add8cf2384374c2df3fedb2e8c32e3c8fc374",
-      "download_count": 9600,
+      "download_count": 14274,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:12Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/install.yaml"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 54821,
       "digest": "sha256:97dea5b349c6e67f5789203b2044cf01ee1116ef45aeeb9bfca49d7b01f74f46",
-      "download_count": 2002,
+      "download_count": 2519,
       "created_at": "2026-12-10T13:36:11Z",
       "updated_at": "2026-12-10T13:36:11Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/manifests.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 25135,
       "digest": "sha256:81364776b7944de53ac80d4f8a8f773d5abe034e525a9cb73dc8ecfa0dedc080",
-      "download_count": 224,
+      "download_count": 311,
       "created_at": "2026-12-10T13:37:03Z",
       "updated_at": "2026-12-10T13:37:04Z",
       "browser_download_url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/provenance.intoto.jsonl"
