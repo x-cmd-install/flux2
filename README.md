@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,805 · **Forks**: 855 · **Open issues**: 1,698 · **Contributors**: 225
+- **Stars**: 8,808 · **Forks**: 850 · **Open issues**: 1,698 · **Contributors**: 225
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 43 | 7 | 14 | 11 | 21 |
-| last60d | 2026-10-17 | 3 | 85 | 10 | 20 | 15 | 85 |
-| 90d | 2026-09-17 | 4 | 106 | 11 | 24 | 17 | 107 |
-| last180d | 2026-06-19 | 10 | 157 | 16 | 48 | 29 | 165 |
-| 360d | 2025-12-21 | 19 | 248 | 23 | 111 | 45 | 263 |
-| last720d | 2024-12-26 | 32 | 424 | 28 | 231 | 85 | 774 |
+| 30d | 2026-11-17 | 2 | 42 | 7 | 13 | 10 | 21 |
+| last60d | 2026-10-18 | 3 | 83 | 10 | 20 | 15 | 85 |
+| 90d | 2026-09-18 | 4 | 103 | 11 | 24 | 17 | 107 |
+| last180d | 2026-06-20 | 10 | 157 | 16 | 48 | 29 | 165 |
+| 360d | 2025-12-22 | 19 | 248 | 23 | 111 | 45 | 263 |
+| last720d | 2024-12-27 | 32 | 424 | 28 | 231 | 85 | 774 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for flux2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:30:26Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:13:36Z._
