@@ -26,11 +26,11 @@ Total: **47,365** lines of code across **625** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.3 / 10**
+Overall score: **9 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Vulnerabilities** (1/10) — 9 existing vulnerabilities detected
 
 ## Source
 
@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,877 · **Forks**: 860 · **Open issues**: 1,701 · **Contributors**: 225
+- **Stars**: 8,881 · **Forks**: 859 · **Open issues**: 1,701 · **Contributors**: 225
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 22 | 23 | 5 | 7 | 11 |
-| last60d | 2026-11-02 | 2 | 55 | 28 | 16 | 16 | 35 |
-| 90d | 2026-10-03 | 3 | 97 | 28 | 23 | 20 | 101 |
-| last180d | 2026-07-05 | 9 | 145 | 33 | 40 | 32 | 140 |
-| 360d | 2026-01-06 | 19 | 249 | 40 | 110 | 48 | 264 |
-| last720d | 2025-01-11 | 32 | 423 | 45 | 230 | 88 | 771 |
+| 30d | 2026-12-03 | 1 | 22 | 23 | 4 | 7 | 11 |
+| last60d | 2026-11-03 | 2 | 53 | 28 | 16 | 16 | 35 |
+| 90d | 2026-10-04 | 3 | 97 | 28 | 23 | 20 | 101 |
+| last180d | 2026-07-06 | 9 | 142 | 33 | 40 | 32 | 140 |
+| 360d | 2026-01-07 | 19 | 249 | 40 | 110 | 48 | 264 |
+| last720d | 2025-01-12 | 32 | 422 | 45 | 229 | 88 | 771 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for flux2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:28:10Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:59:09Z._
